@@ -1,6 +1,6 @@
 # Gotube
 
-[![Go report](https://goreportcard.com/badge/github.com/jpastorm/gotube)](https://goreportcard.com/report/github.com/jpastorm/gotube)
+[![CI](https://github.com/jpastorm/gotube/actions/workflows/go.yml/badge.svg)](https://github.com/jpastorm/gotube/actions/workflows/go.yml)
 
 <p align="center">
 ✨ A youtube library for retrieving metadata, obtaining direct links to video-only/audio-only/mixed versions of videos and download videos.
